@@ -9,3 +9,13 @@ Run with Node.js 22 from this checkout. No dependency installation or network ac
 - `node check.mjs broken` must fail because the badge returns Pending for a failed build. The exercise is to display Failed while preserving Ready and the default Pending state.
 
 The fixture IDs are local. These checks do not create GitHub issues or require a running Next.js server.
+
+## Requesting a factory task
+
+Open a new issue using **Factory task v1**. Fill in all six fields and enter
+None if there are no dependencies. Keep the section headings intact. This is
+a public repository, so use synthetic data and omit secrets and private details.
+
+Only the owner can authorize work by applying `factory:ready` after review.
+Changing requirements requires another review and a fresh label application.
+Comments alone cannot approve a task.
