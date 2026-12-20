@@ -19,3 +19,8 @@ a public repository, so use synthetic data and omit secrets and private details.
 Only the owner can authorize work by applying `factory:ready` after review.
 Changing requirements requires another review and a fresh label application.
 Comments alone cannot approve a task.
+
+The factory runs `make check-fast` with GNU make 4.4.1 and Node.js 24.24.0. It checks
+Ready, Failed and the Pending fallback. The original Failed assertion is
+intentionally red until the badge exercise is completed. The command in
+`factory.yml` requires separate operator approval.
