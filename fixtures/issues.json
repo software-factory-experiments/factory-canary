@@ -1,0 +1,4 @@
+[
+  {"id":"passing","title":"Verify the ready badge","state":"ready","expected":"Ready"},
+  {"id":"broken","title":"Fix the failed build badge","state":"failed","expected":"Failed"}
+]
