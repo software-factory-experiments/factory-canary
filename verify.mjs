@@ -21,7 +21,9 @@ cases.push({ state: 'unknown', expected: 'Pending' })
 for (const { state, expected } of cases) {
   const result = spawnSync(process.execPath, ['--input-type=module', '-e', `
     import { badge } from './badge.mjs'
-    process.stdout.write(JSON.stringify(badge(process.argv[1])))
+    const label = badge(process.argv[1])
+    if (typeof label !== 'string') throw new TypeError('Expected a badge string')
+    process.stdout.write(JSON.stringify(label))
   `, state], { encoding: 'utf8', timeout: 3000, maxBuffer: 1024 })
   if (result.error) throw result.error
   strictEqual(result.status, 0)
